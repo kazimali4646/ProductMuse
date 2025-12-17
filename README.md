@@ -1,0 +1,33 @@
+# ProductMuse
+
+AI product descriptions for WooCommerce. ProductMuse drafts a full description and a short description from what the product already has: its name, categories, attributes, price and dimensions, plus any notes you add. You review the text before anything is saved.
+
+## Features
+
+- **ProductMuse** box on the product edit screen: add notes, pick a tone, click **Write descriptions**
+- Fills both description editors (Visual or Text mode). Nothing is saved until you click **Update**
+- Rewrites an existing description without dropping its facts
+- Store voice in settings: a default tone and a few lines about your store, sent with every request
+- Uses only facts it is given: no invented materials, sizes, awards or reviews
+- Output limited to `<p>`, `<ul>`, `<li>` and `<strong>`
+- HPOS compatible
+
+## Setup
+
+1. Copy the folder to `wp-content/plugins/` and activate it
+2. Add your Anthropic API key under **Settings → ProductMuse**. Better still, put it in `wp-config.php` so it stays out of the database:
+
+   ```php
+   define( 'ANTHROPIC_API_KEY', 'sk-ant-...' );
+   ```
+
+Requests go straight from your site to the Anthropic API using Claude Opus 5.5. Change the model with the `productmuse_model` filter. Usage is billed to your Anthropic account.
+
+## Requirements
+
+- Requires: WordPress 6.4+, PHP 7.4+, WooCommerce 8.0+
+- An Anthropic API key
+
+## License
+
+GPL-2.0-or-later
