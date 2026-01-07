@@ -15,7 +15,7 @@ AI product descriptions for WooCommerce. ProductMuse drafts a full description a
 ## Setup
 
 1. Copy the folder to `wp-content/plugins/` and activate it
-2. Add your Anthropic API key under **Settings ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ ProductMuse**. Better still, put it in `wp-config.php` so it stays out of the database:
+2. Add your Anthropic API key under **Settings ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€šÃ‚Â ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â‚¬Å¾Ã‚Â¢ ProductMuse**. Better still, put it in `wp-config.php` so it stays out of the database:
 
    ```php
    define( 'ANTHROPIC_API_KEY', 'sk-ant-...' );
